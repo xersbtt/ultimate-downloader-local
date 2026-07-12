@@ -1,0 +1,11 @@
+requests>=2.28.0
+python-dotenv>=1.0.0
+rich>=13.0.0
+yt-dlp>=2024.1.1
+customtkinter>=5.2.0
+
+# External binaries required on PATH (not installable via pip):
+#   aria2c      - parallel HTTP downloads (winget install aria2.aria2)
+#   ffmpeg      - YouTube video/audio merging (winget install ffmpeg)
+#   7z / unrar  - archive extraction (winget install 7zip.7zip)
+#   megadl      - Mega.nz downloads, optional (https://megatools.megous.com/)

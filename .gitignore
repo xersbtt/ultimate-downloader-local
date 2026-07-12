@@ -1,0 +1,27 @@
+# Secrets - never commit tokens or credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test/build artifacts
+.pytest_cache/
+build/
+dist/
+
+# Runtime state (lives under the download folder, but just in case)
+session.json
+settings.json
+history.json
+tmdb_cache.json
+fshare_cookies.json
+yt_history.txt
+cookies.txt
+
+# OS noise
+Thumbs.db
+.DS_Store
